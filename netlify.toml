@@ -1,0 +1,6 @@
+# The app is a single-page app: serve index.html for in-app routes such as
+# /login, so opening or refreshing them directly does not return a 404.
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
